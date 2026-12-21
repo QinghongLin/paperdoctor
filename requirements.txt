@@ -1,11 +1,15 @@
-# PaperDoctor — minimal environment
-# Core pipeline: prepare-paper → verify-* → write-summary → write-review
+# PaperDoctor — runtime dependencies
+#
+# PDF parsing is done by the Mathpix API (tools/api_mathpix.py) or the MinerU
+# API (tools/api_mineru.py); no local parser is installed here.
+# Install with:  pip install -r requirements.txt
 
-# PDF → Markdown conversion (tools/pdf_processor.py)
-magic-pdf[full]>=1.3.0
+# HTTP calls to the Mathpix / MinerU APIs and to reference-checking endpoints
+requests>=2.31.0
 
-# PDF page rendering (tools/pdf_render.py)
-pdf2image>=1.17.0
+# PDF rendering (tools/pdf_render.py), quote search (tools/pdf_search.py),
+# and the HTML report builder (tools/build_review.py)
+PyMuPDF>=1.24.0
 
 # Code indexing via AST (tools/code_analyzer.py)
 tree-sitter>=0.23.0
@@ -17,21 +21,14 @@ tree-sitter-c>=0.23.0
 tree-sitter-cpp>=0.23.0
 tree-sitter-rust>=0.23.0
 
-# HTTP requests for reference verification (skills/read-ref)
-requests>=2.31.0
+# --- Optional ---
 
-# PDF annotation + layout check (tools/pdf_annotator.py, write-revise, pdf-layout)
-PyMuPDF>=1.24.0
+# Alternative page renderer; needs the Poppler system package.
+# pdf_render.py falls back to PyMuPDF when this is missing.
+# pdf2image>=1.17.0
 
-# --- Optional (uncomment as needed) ---
+# Config indexing of .yaml / .yml files in code_analyzer.py
+# pyyaml>=6.0
 
-# MCP server mode (mcp_server.py)
-# fastmcp>=0.1.0
-
-# Format checking - verify-format skill
-# numpy>=1.26.0
-# pypdf>=4.0.0
-
-# Review web UI - review-ui skill
-# streamlit>=1.30.0
-# streamlit-pdf-viewer>=0.0.7
+# Config indexing of .toml files on Python < 3.11 (3.11+ uses the stdlib tomllib)
+# tomli>=2.0

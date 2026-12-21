@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Secrets
+.env
+*.key
+
+# Per-paper inputs and generated outputs (PDFs, parsed text, reports, HTML)
+papers/*
+!papers/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

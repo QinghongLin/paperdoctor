@@ -3,16 +3,16 @@
 
 Usage:
     # Process a single PDF
-    python tools/mathpix_api.py papers/agentflow/2510.05592.pdf
+    python tools/api_mathpix.py papers/agentflow/2510.05592.pdf
 
     # Process a PDF and save to specific output path
-    python tools/mathpix_api.py papers/agentflow/2510.05592.pdf -o papers/agentflow/metadata/mathpix.md
+    python tools/api_mathpix.py papers/agentflow/2510.05592.pdf -o papers/agentflow/metadata/mathpix.md
 
     # Check status of a previous job
-    python tools/mathpix_api.py --status 7f0d8e2a-38eb-4775-ac45-05a61bd6b10b
+    python tools/api_mathpix.py --status 7f0d8e2a-38eb-4775-ac45-05a61bd6b10b
 
     # Process all PDFs in a paper directory
-    python tools/mathpix_api.py papers/agentflow/
+    python tools/api_mathpix.py papers/agentflow/
 
 Environment variables (or pass via --app-id / --app-key):
     MATHPIX_APP_ID

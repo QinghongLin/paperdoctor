@@ -158,6 +158,9 @@ def _find_mineru_markdown(paper_file: Path) -> Path:
     stem = paper_file.stem
     metadata_dir = paper_file.parent / "metadata"
     candidates = [
+        # Written by tools/api_mathpix.py (preferred parser)
+        metadata_dir / stem / "mathpix" / f"{stem}.md",
+        # Written by tools/api_mineru.py (fallback parser)
         metadata_dir / stem / "hybrid_auto" / f"{stem}.md",
         metadata_dir / stem / "auto" / f"{stem}.md",
         metadata_dir / f"{stem}.md",
@@ -171,8 +174,9 @@ def _find_mineru_markdown(paper_file: Path) -> Path:
         return matches[0]
 
     raise FileNotFoundError(
-        "MinerU markdown output not found. Run: "
-        f"mineru -p {paper_file} -o {metadata_dir}"
+        "Parsed markdown not found. Run one of:\n"
+        f"  python tools/api_mathpix.py {paper_file}\n"
+        f"  python tools/api_mineru.py -p {paper_file} -o {metadata_dir}"
     )
 
 
