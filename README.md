@@ -7,6 +7,7 @@
 <p align="center"><b>Evidence-grounded and actionable feedback for scientific papers in progress.</b></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2609.16995">Paper</a> ·
   <a href="https://paperdoctor.github.io">Website</a> ·
   <a href="https://github.com/QinghongLin/paperdoctor/issues">Issues</a> ·
   <a href="LICENSE">MIT License</a>
@@ -191,14 +192,14 @@ Issues and pull requests are welcome, including a new check, a clearer skill pro
 
 ## Citation
 
-If you use PaperDoctor in your work, please cite the repository:
+If you use PaperDoctor in your work, please cite the paper:
 
 ```bibtex
-@misc{paperdoctor2026,
-  title        = {PaperDoctor: Evidence-Grounded and Actionable Feedback for Scientific Papers in Progress},
-  author       = {QinghongLin},
-  year         = {2026},
-  howpublished = {\url{https://github.com/QinghongLin/paperdoctor}}
+@article{lin2026paperdoctor,
+  title   = {PaperDoctor: Evidence-Grounded and Actionable Feedback for Scientific Papers in Progress},
+  author  = {Lin, Kevin Qinghong and Hu, Siyuan and Lu, Pan and Chen, Yu and Chen, Yanzhe and Queen, Owen and Chen, Yupeng and Yu, Jialin and Yu, Junchi and Ding, Zifeng and Ji, Yuanfeng and Liu, Sheng and Gu, Jindong and Li, Linjie and Shou, Mike Zheng and Torr, Philip and Zou, James},
+  journal = {arXiv preprint arXiv:2609.16995},
+  year    = {2026}
 }
 ```
 
