@@ -18,10 +18,6 @@
   <img alt="Status: research preview" src="https://img.shields.io/badge/status-research%20preview-orange">
 </p>
 
-<p align="center">
-  University of Oxford · Stanford University · National University of Singapore · University of Washington · University of Cambridge
-</p>
-
 PaperDoctor checks a draft paper against the evidence that is supposed to support it: the writing, the code, the math, the experiments, the related work, the bibliography, and the visual layout. Every finding lands in one interactive report, with a quote you can jump back to on the page.
 
 <p align="center">
