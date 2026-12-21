@@ -1,8 +1,7 @@
-<p align="center">
-  <img src="assets/logo.png" alt="PaperDoctor logo" width="80">
-</p>
-
-<h1 align="center">PaperDoctor</h1>
+<h1 align="center">
+  <img src="assets/logo.png" alt="" height="40" valign="middle">
+  PaperDoctor
+</h1>
 
 <p align="center"><b>Evidence-grounded and actionable feedback for scientific papers in progress.</b></p>
 
