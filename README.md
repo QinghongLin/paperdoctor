@@ -10,7 +10,8 @@
   <a href="https://arxiv.org/abs/2609.16995">Paper</a> ·
   <a href="https://paperdoctor.github.io">Website</a> ·
   <a href="https://github.com/QinghongLin/paperdoctor/issues">Issues</a> ·
-  <a href="LICENSE">MIT License</a>
+  <a href="LICENSE">MIT License</a> ·
+  <a href="https://arxiv.org/pdf/2609.16995">arXiv PDF</a>
 </p>
 
 <p align="center">
